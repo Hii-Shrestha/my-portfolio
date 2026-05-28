@@ -4,22 +4,24 @@ const Projects = () => {
   // Simple and professional project list (Kept completely unchanged as requested)
   const customProjects = [
     { 
-      title: "1. Skin Tone Dressing Suggestion Engine", 
-      desc: "A smart web application that helps users find the best clothing colors based on their skin undertone (Warm, Cool, or Neutral). It uses React for a smooth user interface, while the Node.js/Express backend processes the color matching logic and stores custom style data securely in MongoDB.", 
-      tech: "MERN STACK + COLOR THEORY API",
-      github: "https://github.com/Hii-Shrestha/Skin-Tone-Based-Project" // <-- Apni link yahan dalein
-    },
-    { 
-      title: "2. AUTOFACE - Attendance System", 
+      title: "1. AUTOFACE - Attendance System", 
       desc: "An automated attendance platform that uses a laptop or web camera to mark attendance through facial recognition, eliminating the need for biometric hardware. It integrates the FaceAPI.js library on the React frontend and securely logs daily attendance records in a MongoDB database.", 
       tech: "MERN STACK + FACEAPI.JS",
       github: "https://github.com/Hii-Shrestha/Autoface" 
     },
     { 
-      title: "3. Exam Management System", 
+      title: "2. Exam Management System", 
       desc: "A complete online examination portal where teachers can create tests and students can take exams digitally. Built with a clean Bootstrap layout, the Node.js and Express backend manages the timers, randomizes questions, and automatically calculates scores to save them in MongoDB.", 
       tech: "MERN STACK + BOOTSTRAP",
       github: "https://github.com/YOUR_USERNAME/exam-portal" // <-- Apni link yahan dalein
+    }, 
+  
+      { 
+  title: "3. Skin Tone Dressing Suggestion Engine", 
+  desc: "A smart web application designed to help users discover the ideal clothing colors based on their specific skin undertone (Warm, Cool, or Neutral). Built using native HTML5 for structure and clean CSS3 for a responsive layout, the core logic is driven by modern JavaScript to dynamically process color matching according to color theory principles.", 
+  tech: "HTML5 + CSS3 + JAVASCRIPT + COLOR THEORY API",
+  github: "https://github.com/Hii-Shrestha/Skin-Tone-Based-Project"
+
     }
   ];
 
