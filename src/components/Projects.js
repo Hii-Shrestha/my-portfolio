@@ -7,13 +7,15 @@ const Projects = () => {
       title: "1. AUTOFACE - Attendance System", 
       desc: "An automated attendance platform that uses a laptop or web camera to mark attendance through facial recognition, eliminating the need for biometric hardware. It integrates the FaceAPI.js library on the React frontend and securely logs daily attendance records in a MongoDB database.", 
       tech: "MERN STACK + FACEAPI.JS",
-      github: "https://github.com/Hii-Shrestha/Autoface" 
+      github: "https://github.com/Hii-Shrestha/Autoface" ,
+      live: "https://autoface.vercel.app/"
     },
     { 
       title: "2. Exam Management System", 
       desc: "A complete online examination portal where teachers can create tests and students can take exams digitally. Built with a clean Bootstrap layout, the Node.js and Express backend manages the timers, randomizes questions, and automatically calculates scores to save them in MongoDB.", 
       tech: "MERN STACK + BOOTSTRAP",
-      github: "https://github.com/YOUR_USERNAME/exam-portal" // <-- Apni link yahan dalein
+      github: "https://github.com/Hii-Shrestha/ExamPrep", // <-- Apni link yahan dalein
+      live: "https://exam-prep-mauve-one.vercel.app/home"
     }, 
   
       { 
