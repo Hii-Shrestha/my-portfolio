@@ -1,5 +1,5 @@
 import React from 'react';
-import myPhoto from '../images/me.jpg';
+import myPhoto from '../images/my-avatar.jpg';
 
 const Hero = () => {
   return (
@@ -7,7 +7,7 @@ const Hero = () => {
       {/* Left Text Block */}
       <div className="hero-left">
         {/* 'developer-name' ko badal kar 'developer-tag' kiya */}
-        <div className="developer-tag">Shrestha Gupta</div>
+        <div className="developer-tag">Hi, I'm Shrestha Gupta</div>
         <h1 className="hero-title">
           Building Robust MERN Stack Systems & Scalable Web Architectures
         </h1>
